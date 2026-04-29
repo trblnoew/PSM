@@ -1,3 +1,6 @@
+## 목적
+오랜만에 아키텍처 구조 짜는거 연습. 기능 구현은 러프하게
+
 ## 프로젝트 개요
 - AI 기반 일정관리 + 할일 추천 서비스
 - Spring Boot 3.5.14 / Thymeleaf / Spring Security
