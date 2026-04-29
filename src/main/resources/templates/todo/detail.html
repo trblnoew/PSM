@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/header :: head('할일 상세')}"></head>
+<body class="d-flex flex-column min-vh-100">
+
+<nav th:replace="~{fragments/header :: navbar}"></nav>
+
+<main class="container flex-grow-1 py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-7">
+            <div class="d-flex align-items-center gap-2 mb-4">
+                <a th:href="@{/todo}" class="btn btn-outline-secondary btn-sm">
+                    <i class="bi bi-arrow-left me-1"></i>목록
+                </a>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-start justify-content-between mb-2">
+                        <h3 class="fw-bold mb-0"
+                            th:classappend="${todo.completed} ? 'text-decoration-line-through text-muted' : ''"
+                            th:text="${todo.title}">제목</h3>
+                        <span th:if="${todo.completed}" class="badge bg-success ms-3 flex-shrink-0">완료</span>
+                        <span th:unless="${todo.completed}" class="badge bg-secondary ms-3 flex-shrink-0">진행중</span>
+                    </div>
+
+                    <!-- 예정일 + 우선순위 -->
+                    <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
+                        <span th:if="${todo.dueDate != null}"
+                              th:with="today=${#temporals.createToday()}"
+                              th:class="${todo.dueDate.isBefore(today) and !todo.completed} ? 'badge bg-danger fs-6' : (${todo.dueDate.isEqual(today)} ? 'badge bg-warning text-dark fs-6' : 'badge bg-light text-secondary border fs-6')">
+                            <i class="bi bi-calendar-event me-1"></i>
+                            <span th:text="'예정일: ' + ${#temporals.format(todo.dueDate, 'yyyy년 MM월 dd일')}"></span>
+                        </span>
+                        <span th:unless="${todo.priority.name() == 'NONE'}"
+                              th:class="'badge fs-6 bg-' + ${todo.priority.badgeColor} + (${todo.priority.name() == 'IMPORTANT'} ? ' text-dark' : '')">
+                            <i class="bi bi-flag me-1"></i>
+                            <span th:text="${todo.priority.label}"></span>
+                        </span>
+                    </div>
+
+                    <hr>
+
+                    <div class="mb-4" style="min-height: 80px;">
+                        <p th:if="${todo.content != null and !todo.content.isEmpty()}"
+                           th:text="${todo.content}"
+                           class="text-break" style="white-space: pre-wrap;"></p>
+                        <p th:unless="${todo.content != null and !todo.content.isEmpty()}"
+                           class="text-muted fst-italic">내용이 없습니다.</p>
+                    </div>
+
+                    <div class="text-muted small mb-4">
+                        <span th:text="'등록일: ' + ${#temporals.format(todo.createdAt, 'yyyy-MM-dd HH:mm')}"></span>
+                        <span class="mx-2">|</span>
+                        <span th:text="'수정일: ' + ${#temporals.format(todo.updatedAt, 'yyyy-MM-dd HH:mm')}"></span>
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <a th:href="@{/todo/{id}/edit(id=${todo.id})}" class="btn btn-dark btn-sm">
+                            <i class="bi bi-pencil me-1"></i>수정
+                        </a>
+                        <form th:action="@{/todo/{id}/delete(id=${todo.id})}" method="post" class="d-inline">
+                            <button type="submit" class="btn btn-outline-danger btn-sm"
+                                    onclick="return confirm('정말 삭제하시겠습니까?')">
+                                <i class="bi bi-trash me-1"></i>삭제
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer th:replace="~{fragments/footer :: footer}"></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script th:src="@{/js/main.js}"></script>
+</body>
+</html>
