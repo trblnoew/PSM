@@ -1,0 +1,198 @@
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :resolveMainClassName UP-TO-DATE
+
+> Task :bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-05-05T15:06:21.240+09:00  INFO 18452 --- [PSM] [  restartedMain] com.example.psm.PsmApplication           : Starting PsmApplication using Java 17.0.17 with PID 18452 (C:\Users\gch06\IdeaProjects\PSM\build\classes\java\main started by gch06 in C:\Users\gch06\IdeaProjects\PSM)
+2026-05-05T15:06:21.242+09:00  INFO 18452 --- [PSM] [  restartedMain] com.example.psm.PsmApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-05-05T15:06:21.277+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\gch06\.gradle\caches\modules-2\files-2.1\com.oracle.database.jdbc\ojdbc11\23.7.0.25.01\665f52abef9122ce003b5cfc1d9d44f7302e2cfe\ojdbc11-23.7.0.25.01.jar referenced one or more files that do not exist: file:/C:/Users/gch06/.gradle/caches/modules-2/files-2.1/com.oracle.database.jdbc/ojdbc11/23.7.0.25.01/665f52abef9122ce003b5cfc1d9d44f7302e2cfe/oraclepki.jar
+2026-05-05T15:06:21.277+09:00  INFO 18452 --- [PSM] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-05T15:06:21.277+09:00  INFO 18452 --- [PSM] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-05T15:06:21.880+09:00  INFO 18452 --- [PSM] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-05T15:06:21.937+09:00  INFO 18452 --- [PSM] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 48 ms. Found 2 JPA repository interfaces.
+2026-05-05T15:06:22.450+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-05T15:06:22.462+09:00  INFO 18452 --- [PSM] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-05T15:06:22.463+09:00  INFO 18452 --- [PSM] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-05T15:06:22.504+09:00  INFO 18452 --- [PSM] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-05T15:06:22.505+09:00  INFO 18452 --- [PSM] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1226 ms
+2026-05-05T15:06:22.706+09:00  INFO 18452 --- [PSM] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-05T15:06:22.756+09:00  INFO 18452 --- [PSM] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.49.Final
+2026-05-05T15:06:22.785+09:00  INFO 18452 --- [PSM] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-05T15:06:23.042+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-05T15:06:23.069+09:00  INFO 18452 --- [PSM] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-05T15:06:23.354+09:00  INFO 18452 --- [PSM] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@1e2892f0
+2026-05-05T15:06:23.356+09:00  INFO 18452 --- [PSM] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-05T15:06:23.479+09:00  WARN 18452 --- [PSM] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-05T15:06:23.571+09:00  INFO 18452 --- [PSM] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 23.26
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-05T15:06:24.344+09:00  INFO 18452 --- [PSM] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-05T15:06:24.525+09:00  INFO 18452 --- [PSM] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-05T15:06:24.852+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-05T15:06:25.428+09:00  WARN 18452 --- [PSM] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-05T15:06:25.451+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-05-05T15:06:25.543+09:00  INFO 18452 --- [PSM] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-05-05T15:06:25.806+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-05-05T15:06:25.831+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-05T15:06:25.838+09:00  INFO 18452 --- [PSM] [  restartedMain] com.example.psm.PsmApplication           : Started PsmApplication in 4.942 seconds (process running for 5.291)
+2026-05-05T15:07:55.015+09:00  INFO 18452 --- [PSM] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-05T15:07:55.015+09:00  INFO 18452 --- [PSM] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-05T15:07:55.016+09:00  INFO 18452 --- [PSM] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+Hibernate: 
+    select
+        u1_0."id",
+        u1_0."created_at",
+        u1_0."email",
+        u1_0."password",
+        u1_0."role",
+        u1_0."username" 
+    from
+        "users" u1_0 
+    where
+        u1_0."username"=?
+2026-05-05T15:16:54.791+09:00  INFO 18452 --- [PSM] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 13 class path changes (0 additions, 0 deletions, 13 modifications)
+2026-05-05T15:16:54.795+09:00  INFO 18452 --- [PSM] [       Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-05T15:16:54.860+09:00  INFO 18452 --- [PSM] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-05T15:16:54.862+09:00  INFO 18452 --- [PSM] [       Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-05T15:16:54.865+09:00  INFO 18452 --- [PSM] [       Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-05T15:16:54.872+09:00  INFO 18452 --- [PSM] [       Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-05-05T15:16:54.959+09:00  INFO 18452 --- [PSM] [  restartedMain] com.example.psm.PsmApplication           : Starting PsmApplication using Java 17.0.17 with PID 18452 (C:\Users\gch06\IdeaProjects\PSM\build\classes\java\main started by gch06 in C:\Users\gch06\IdeaProjects\PSM)
+2026-05-05T15:16:54.960+09:00  INFO 18452 --- [PSM] [  restartedMain] com.example.psm.PsmApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-05-05T15:16:55.169+09:00  INFO 18452 --- [PSM] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-05T15:16:55.186+09:00  INFO 18452 --- [PSM] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 2 JPA repository interfaces.
+2026-05-05T15:16:55.267+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-05T15:16:55.268+09:00  INFO 18452 --- [PSM] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-05T15:16:55.268+09:00  INFO 18452 --- [PSM] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-05T15:16:55.287+09:00  INFO 18452 --- [PSM] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-05T15:16:55.287+09:00  INFO 18452 --- [PSM] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 325 ms
+2026-05-05T15:16:55.321+09:00  INFO 18452 --- [PSM] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-05T15:16:55.326+09:00  INFO 18452 --- [PSM] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-05T15:16:55.337+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-05T15:16:55.338+09:00  INFO 18452 --- [PSM] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-05-05T15:16:55.388+09:00  INFO 18452 --- [PSM] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection oracle.jdbc.driver.T4CConnection@442f22b3
+2026-05-05T15:16:55.389+09:00  INFO 18452 --- [PSM] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-05-05T15:16:55.391+09:00  WARN 18452 --- [PSM] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-05T15:16:55.392+09:00  INFO 18452 --- [PSM] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 23.26
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-05T15:16:55.445+09:00  INFO 18452 --- [PSM] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-05T15:16:55.562+09:00  INFO 18452 --- [PSM] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-05T15:16:55.657+09:00  WARN 18452 --- [PSM] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-05T15:16:55.663+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-05-05T15:16:55.688+09:00  INFO 18452 --- [PSM] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-05-05T15:16:55.729+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-05-05T15:16:55.737+09:00  INFO 18452 --- [PSM] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-05T15:16:55.740+09:00  INFO 18452 --- [PSM] [  restartedMain] com.example.psm.PsmApplication           : Started PsmApplication in 0.811 seconds (process running for 635.193)
+2026-05-05T15:16:55.741+09:00  INFO 18452 --- [PSM] [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-05-05T15:17:03.149+09:00  INFO 18452 --- [PSM] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-05T15:17:03.149+09:00  INFO 18452 --- [PSM] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-05T15:17:03.150+09:00  INFO 18452 --- [PSM] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+Hibernate: 
+    select
+        u1_0."id",
+        u1_0."created_at",
+        u1_0."email",
+        u1_0."password",
+        u1_0."role",
+        u1_0."username" 
+    from
+        "users" u1_0 
+    where
+        u1_0."username"=?
+Hibernate: 
+    select
+        u1_0."id",
+        u1_0."created_at",
+        u1_0."email",
+        u1_0."password",
+        u1_0."role",
+        u1_0."username" 
+    from
+        "users" u1_0 
+    where
+        u1_0."username"=?
+Hibernate: 
+    select
+        t1_0."id",
+        t1_0."completed",
+        t1_0."content",
+        t1_0."created_at",
+        t1_0."due_date",
+        t1_0."end_time",
+        t1_0."location",
+        t1_0."priority",
+        t1_0."start_time",
+        t1_0."title",
+        t1_0."updated_at",
+        t1_0."user_id" 
+    from
+        "todos" t1_0 
+    where
+        t1_0."user_id"=?
+2026-05-05T15:17:06.881+09:00  INFO 18452 --- [PSM] [nio-8080-exec-8] c.e.p.exception.GlobalExceptionHandler   : 리소스 없음 (무시 가능): /.well-known/appspecific/com.chrome.devtools.json
+2026-05-05T15:17:06.887+09:00  WARN 18452 --- [PSM] [nio-8080-exec-8] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .well-known/appspecific/com.chrome.devtools.json.]
+Hibernate: 
+    select
+        u1_0."id",
+        u1_0."created_at",
+        u1_0."email",
+        u1_0."password",
+        u1_0."role",
+        u1_0."username" 
+    from
+        "users" u1_0 
+    where
+        u1_0."username"=?
+Hibernate: 
+    select
+        t1_0."id",
+        t1_0."completed",
+        t1_0."content",
+        t1_0."created_at",
+        t1_0."due_date",
+        t1_0."end_time",
+        t1_0."location",
+        t1_0."priority",
+        t1_0."start_time",
+        t1_0."title",
+        t1_0."updated_at",
+        t1_0."user_id" 
+    from
+        "todos" t1_0 
+    where
+        t1_0."user_id"=?
+2026-05-05T15:17:08.234+09:00  INFO 18452 --- [PSM] [nio-8080-exec-2] c.e.p.exception.GlobalExceptionHandler   : 리소스 없음 (무시 가능): /.well-known/appspecific/com.chrome.devtools.json
+2026-05-05T15:17:08.234+09:00  WARN 18452 --- [PSM] [nio-8080-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .well-known/appspecific/com.chrome.devtools.json.]
+2026-05-05T15:17:09.365+09:00  INFO 18452 --- [PSM] [nio-8080-exec-6] c.e.p.exception.GlobalExceptionHandler   : 리소스 없음 (무시 가능): /.well-known/appspecific/com.chrome.devtools.json
+2026-05-05T15:17:09.365+09:00  WARN 18452 --- [PSM] [nio-8080-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource .well-known/appspecific/com.chrome.devtools.json.]

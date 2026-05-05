@@ -35,6 +35,15 @@ public class Todo {
     @Column(name = "PRIORITY", length = 30, nullable = false)
     private Priority priority = Priority.NONE;
 
+    @Column
+    private LocalDateTime startTime;
+
+    @Column
+    private LocalDateTime endTime;
+
+    @Column(length = 200)
+    private String location;
+
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "user_id", nullable = false)
     private User user;
@@ -56,20 +65,34 @@ public class Todo {
     }
 
     @Builder
-    public Todo(String title, String content, boolean completed, User user, LocalDate dueDate, Priority priority) {
-        this.title    = title;
-        this.content  = content;
+    public Todo(String title, String content, boolean completed, User user,
+                LocalDate dueDate, Priority priority,
+                LocalDateTime startTime, LocalDateTime endTime, String location) {
+        this.title     = title;
+        this.content   = content;
         this.completed = completed;
-        this.user     = user;
-        this.dueDate  = dueDate;
+        this.user      = user;
+        this.dueDate   = dueDate;
+        this.priority  = priority != null ? priority : Priority.NONE;
+        this.startTime = startTime;
+        this.endTime   = endTime;
+        this.location  = location;
+    }
+
+    public void updatePriority(Priority priority) {
         this.priority = priority != null ? priority : Priority.NONE;
     }
 
-    public void update(String title, String content, boolean completed, LocalDate dueDate, Priority priority) {
+    public void update(String title, String content, boolean completed,
+                       LocalDate dueDate, Priority priority,
+                       LocalDateTime startTime, LocalDateTime endTime, String location) {
         this.title     = title;
         this.content   = content;
         this.completed = completed;
         this.dueDate   = dueDate;
         this.priority  = priority != null ? priority : Priority.NONE;
+        this.startTime = startTime;
+        this.endTime   = endTime;
+        this.location  = location;
     }
 }

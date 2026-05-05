@@ -1,5 +1,6 @@
 package com.example.psm.service;
 
+import com.example.psm.dto.PriorityRecommendDto;
 import com.example.psm.dto.TodoDto;
 
 import java.time.LocalDate;
@@ -18,4 +19,6 @@ public interface TodoService {
     TodoDto.Response update(Long id, TodoDto.UpdateRequest request, String username);
 
     void delete(Long id, String username);
+
+    void applyAiPriority(List<PriorityRecommendDto.ApplyItem> items, String username);
 }

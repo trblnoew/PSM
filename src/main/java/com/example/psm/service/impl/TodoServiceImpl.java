@@ -1,7 +1,9 @@
 package com.example.psm.service.impl;
 
+import com.example.psm.domain.Priority;
 import com.example.psm.domain.Todo;
 import com.example.psm.domain.User;
+import com.example.psm.dto.PriorityRecommendDto;
 import com.example.psm.dto.TodoDto;
 import com.example.psm.repository.TodoRepository;
 import com.example.psm.service.TodoService;
@@ -65,7 +67,11 @@ public class TodoServiceImpl implements TodoService {
                 .user(user)
                 .dueDate(request.dueDate())
                 .priority(request.priority())
+                .startTime(request.startTime())
+                .endTime(request.endTime())
+                .location(request.location())
                 .build();
+        user.markAiDirty();
         return TodoDto.Response.from(todoRepository.save(todo));
     }
 
@@ -75,7 +81,10 @@ public class TodoServiceImpl implements TodoService {
         User user = userService.findByUsername(username);
         Todo todo = todoRepository.findByIdAndUser(id, user)
                 .orElseThrow(() -> new IllegalArgumentException("할일을 찾을 수 없습니다."));
-        todo.update(request.title(), request.content(), request.completed(), request.dueDate(), request.priority());
+        todo.update(request.title(), request.content(), request.completed(),
+                request.dueDate(), request.priority(),
+                request.startTime(), request.endTime(), request.location());
+        user.markAiDirty();
         return TodoDto.Response.from(todo);
     }
 
@@ -86,5 +95,17 @@ public class TodoServiceImpl implements TodoService {
         Todo todo = todoRepository.findByIdAndUser(id, user)
                 .orElseThrow(() -> new IllegalArgumentException("할일을 찾을 수 없습니다."));
         todoRepository.delete(todo);
+        user.markAiDirty();
+    }
+
+    @Override
+    @Transactional
+    public void applyAiPriority(List<PriorityRecommendDto.ApplyItem> items, String username) {
+        User user = userService.findByUsername(username);
+        for (PriorityRecommendDto.ApplyItem item : items) {
+            todoRepository.findByIdAndUser(item.id(), user)
+                    .ifPresent(todo -> todo.updatePriority(Priority.valueOf(item.priority())));
+        }
+        user.clearAiDirty();
     }
 }

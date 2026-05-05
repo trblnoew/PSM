@@ -1,7 +1,10 @@
 {
   "permissions": {
     "allow": [
-      "WebSearch"
+      "WebSearch",
+      "WebFetch(domain:ai.google.dev)",
+      "Read(//mnt/c/Users/gch06/IdeaProjects/**)",
+      "Bash(./gradlew build *)"
     ]
   }
 }

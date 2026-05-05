@@ -33,10 +33,17 @@ public class User {
     @Column(updatable = false)
     private LocalDateTime createdAt;
 
+    @Column(nullable = false)
+    private boolean aiDirty = true;
+
     @PrePersist
     protected void onCreate() {
         createdAt = LocalDateTime.now();
     }
+
+    public void markAiDirty() { this.aiDirty = true; }
+    public void clearAiDirty() { this.aiDirty = false; }
+    public boolean isAiDirty() { return aiDirty; }
 
     @Builder
     public User(String username, String password, String email, String role) {
